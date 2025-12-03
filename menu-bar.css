@@ -1,0 +1,779 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+	padding:0;
+   margin:0;
+	scroll-behavior: smooth;
+	font-family:Montserrat;
+}
+
+body{
+	width:100%;
+	height:100vh;
+	background: radial-gradient(circle, #001024, #000c1d);
+	overflow: hidden;
+}
+
+.parallax-container {
+  position: relative;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+	background-color:#001024;
+	opacity:0.3;
+}
+
+.images-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 200vh; /* So images can scroll */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease-out;
+}
+
+.parallax-img {
+  width: 37%;
+  height: auto;
+  margin: 2vh 0;
+  object-fit: cover;
+  filter: brightness(0.6) contrast(1.1); /* Match color grading */
+}
+
+@media screen and (min-width:601px) and (max-width: 768px) {
+  .parallax-bg {
+    background-attachment: scroll;
+    background-position: center center;
+  }
+	
+	.parallax-img{
+		width:35%;
+	}
+}
+
+@media screen and (max-width:600px){
+	.parallax-bg {
+    background-attachment: scroll;
+    background-position: center center;
+  }
+}
+
+.overlay-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color:#000c1d rgba(250, 250, 250, 0.2); /* Light semi-transparent panel */
+  z-index: 10;
+  pointer-events: none; /* Let mouse events pass through */
+}
+
+.back-cross {
+  position: fixed;
+  top: 4vh;
+  left:5vw;
+  font-size: 4rem;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(0,0,0,0.5);
+  border-radius: 50%;
+  width: 4vh;
+  height: 4vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  cursor:pointer;
+	pointer-events:auto;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.back-cross:hover {
+  background-color: #d0a73d;
+  transform: scale(1.1);
+}
+
+
+
+.logo img{
+	position:absolute;
+	top:3vh;
+	left:29vw;
+	height:9vh;
+	z-index:10;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.logo:hover img{
+	transform: scale(1.05)
+}
+
+
+
+.favourite img {
+  position: absolute;
+  top: 5vh;
+  left: 63vw;
+  width: auto;
+  height: 6vh;
+	overflow:hidden;
+  object-fit: cover;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.favourite:hover .img-default {
+  opacity: 0;
+}
+
+.favourite:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.1); /* grow effect */
+}
+
+.call img {
+  position: absolute;
+  top: 5vh;
+  left: 93vw;
+	z-index:99999999;
+  width: auto;
+  height: 6vh;
+	overflow:hidden;
+  object-fit: cover;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.call:hover .img-default {
+  opacity: 0;
+}
+
+.call:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.1); /* grow effect */
+}
+
+.search-container {
+  position: absolute;
+  top:5vh;
+  left: 69vw;
+  background-color: #191c10;
+  height: 6vh;
+  width: 15vw;
+  display: flex;
+  align-items: center;
+  padding: 0 1rem;
+  border-radius: 3rem;
+	z-index:10;
+  transition: background-color 0.3s ease; 
+	
+	pointer-events:auto;
+}
+
+.search-container:hover {
+  background-color: black;
+	width: 20vw;
+}
+
+.search-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 10px;
+  filter: brightness(1000%); /* Makes sure icon stays white */
+}
+
+.search-container input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+  font-family: inherit;
+}
+.about-us{
+	font-size:1.7rem;
+	position:absolute;
+	top:25vh;
+		left:30vw;
+	color:white;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.about-us:hover{
+	transform:scale(1.1);
+	color:#d0a73d;
+}
+
+.how-to-buy{
+	font-size:1.7rem;
+	position:absolute;
+	top:31vh;
+		left:30vw;
+	color:white;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.how-to-buy:hover{
+	transform:scale(1.1);
+	color:#d0a73d;
+}
+
+.infra-res{
+	font-size:1.7rem;
+	position:absolute;
+	top:37vh;
+		left:30vw;
+	color:white;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.infra-res:hover{
+	transform:scale(1.1);
+	color:#d0a73d;
+}
+
+.infra-com{
+	font-size:1.7rem;
+	position:absolute;
+	top:43vh;
+		left:30vw;
+	color:white;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.infra-com:hover{
+	transform:scale(1.1);
+	color:#d0a73d;
+}
+
+.cfo{
+	font-size:1.7rem;
+	position:absolute;
+	top:49vh;
+		left:30vw;
+	color:white;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.cfo:hover{
+	transform:scale(1.1);
+	color:#d0a73d;
+}
+
+.video{
+	display:flex;
+	position:absolute;
+	bottom:15vh;
+	left:15vw;
+	font-size:1.2rem;
+	padding:20px;
+	height:4vh;
+	color:white;
+	border:1.5px solid white;
+	gap:10px;
+	border-radius:20px;
+	transition: opacity 0.3s ease, transform 0.4s ease;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.video img{
+	width:1.5vw;
+	height:3vh;
+}
+
+.video:hover{
+	border:1.5px solid #d0a73d;
+	
+	transform: scale(1.05)
+}
+
+.callback{
+	font-size:1.2rem;
+	color:white;
+	position:absolute;
+	bottom:15vh;
+	right:15vw;
+	cursor:pointer;
+	pointer-events:auto;
+}
+
+.callback:hover{
+	color:#d0a73d;
+}
+
+.form-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.form-overlay.active {
+  display: flex;
+  animation: slideUp 0.4s ease-out forwards;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100vh); opacity: 0; }
+  to   { transform: translateY(0); opacity: 1; }
+}
+
+body.modal-open .header,
+body.modal-open main,
+body.modal-open .footer {
+  filter: blur(5px);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Modal content */
+.container {
+  background-color: #e8dcd9;
+  padding: 2rem;
+  width: 25vw;
+  height: 45vh;
+  border-radius: 1rem;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.4);
+  z-index: 10000;
+  color: #000;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.input-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #444;
+  background: transparent;
+  padding: 0.5rem 0;
+  font-size: 1rem;
+  outline: none;
+  color: #000;
+}
+
+.submit-btn {
+  background-color: #0d3b66;
+  color: white;
+  border: none;
+  width: 4vw;
+  height: 8vh;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 4rem auto 0;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #05213d;
+}
+
+.submit-btn svg {
+  width: 2vw;
+  height: 5vh;
+}
+
+.close-form {
+  position: absolute;
+  top: 10px;
+  right: 18px;
+  font-size: 1.5rem;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Callback trigger button style */
+.callback {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #f4cb4b;
+  background: #191c10;
+  padding: 1rem 2rem;
+  border-radius: 5vw;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.callback:hover {
+  background: white;
+  color: #000;
+}
+
+@media screen and (min-width: 1920px){
+	
+.callback {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #f4cb4b;
+  background: #191c10;
+	padding: 1.5rem 2.5rem;}
+	
+	
+  .logo img {
+    top: 2vh;
+    left: 25vw;
+    height: 8vh;
+  }
+
+  
+  .favourite img {
+    top: 3vh;
+    height: 6vh;
+  }
+
+  
+
+  .favourite img{
+    left: 60.5vw;
+  }
+
+  .search-container {
+    left: 65vw;
+    top:3vh;
+    width: 20vw;
+	  height:6vh;
+    padding: 0 0.8rem;
+	  
+  }
+
+  .search-container:hover {
+    width: 26vw;
+  }
+
+	.search-icon{
+		height:5vh;
+		width:auto;
+	}
+  .call img {
+    left: auto;
+    right: 2vw;
+    height: 6vh;
+	  top:3vh;
+  }
+	
+	.about-us,
+  .how-to-buy,
+  .infra-res,
+  .infra-com,
+  .cfo {
+    font-size: 1.75rem;
+    left: 28vw;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1200px) {
+  .logo img {
+    top: 2vh;
+    left: 20vw;
+    height: 10vh;
+  }
+
+  
+  
+  .favourite img{
+    left: 60vw;
+	   top: 5vh;
+    height: 6vh;
+  }
+
+  .search-container {
+    left: 65vw;
+    
+    width: 20vw;
+	  height:6vh;
+    padding: 0 0.8rem;
+	  
+  }
+
+  .search-container:hover {
+    width: 26vw;
+  }
+
+	.search-icon{
+		height:5vh;
+		width:auto;
+	}
+  .call img {
+    left: auto;
+    right: 2vw;
+    height: 6vh;
+  }
+
+  .about-us,
+  .how-to-buy,
+  .infra-res,
+  .infra-com,
+  .cfo {
+    font-size: 1.5rem;
+    left: 28vw;
+  }
+
+  .about-us { top: 20vh; }
+  .how-to-buy { top: 26vh; }
+  .infra-res { top: 32vh; }
+  .infra-com { top: 38vh; }
+  .cfo { top: 44vh; }
+
+  .video {
+    font-size: 1rem;
+    bottom: 10vh;
+    left: 5vw;
+    padding: 12px;
+  }
+
+  .video img {
+    width: 3vh;
+    height: 3vh;
+  }
+
+  .callback {
+    font-size: 1rem;
+    padding: 0.8rem 1.6rem;
+    bottom: 10vh;
+    right: 5vw;
+  }
+
+  .container {
+    width: 40vw;
+    padding: 1.5rem;
+  }
+
+  .submit-btn {
+    width: 5vw;
+    height: 5vw;
+	 margin:2rem auto 0;
+  }
+
+  .submit-btn svg {
+    width: 5vw;
+    height: 4vh;
+  }
+}
+
+@media screen and (min-width: 601px) and (max-width: 768px) {
+  .logo img {
+    height: 9vh;
+    left: 20vw;
+    top: 2vh;
+  }
+
+  
+  .favourite img{
+    top: 3vh;
+    left: 57vw;
+	  height:6vh;
+  }
+
+  .search-container {
+    top: 3vh;
+    left: 65vw;
+    width: 17vw;
+    height: 6vh;
+    justify-content: start;
+  }
+
+  .search-container:hover {
+    width: 22vw;
+  }
+	
+	.search-icon{
+		height:4.5vh;
+		left:1vw;
+	}
+
+  .call img {
+    top: 3vh;
+    left: 93vw;
+    height:6vh;
+  }
+  .about-us,
+  .how-to-buy,
+  .infra-res,
+  .infra-com,
+  .cfo {
+    font-size: 1.4rem;
+    left: 28vw;
+  }
+
+  .about-us { top: 20vh; }
+  .how-to-buy { top: 26vh; }
+  .infra-res { top: 32vh; }
+  .infra-com { top: 38vh; }
+  .cfo { top: 44vh; }
+
+  .video {
+    font-size: 1rem;
+    bottom: 10vh;
+    left: 5vw;
+    padding: 12px;
+  }
+
+  .video img {
+    width: 3vh;
+    height: 3vh;
+  }
+
+  .callback {
+    font-size: 1rem;
+    padding: 0.8rem 1.6rem;
+    bottom: 10vh;
+    right: 5vw;
+  }
+
+  .container {
+    width: 40vw;
+    padding: 1.5rem;
+  }
+
+  .submit-btn {
+    width: 5vw;
+    height: 5vw;
+	 margin:2rem auto 0;
+  }
+
+  .submit-btn svg {
+    width: 5vw;
+    height: 4vh;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+  .logo img {
+    height: 7vh;
+    left: 17vw;
+    top: 2vh;
+  }
+
+  
+
+  .favourite img{
+    top: 12vh;
+    left: 89vw;
+	  height:5vh;
+	  
+  }
+
+  .search-container {
+    top: 3vh;
+    left: 52vw;
+    width: 17vw;
+    height: 5vh;
+    justify-content: start;
+  }
+
+  .search-container:hover {
+    width: 25vw;
+  }
+	
+	.search-icon{
+		height:3.5vh;
+		width:auto;
+	}
+	
+	.search-container input{
+		font-size:0.8rem;
+		top:4vh;
+	}
+
+  .call img {
+    top: 3vh;
+    left: 89vw;
+    height:5vh;
+  }
+  .about-us,
+  .how-to-buy,
+  .infra-res,
+  .infra-com,
+  .cfo {
+    font-size: 1.3rem;
+    left: 28vw;
+  }
+
+  .about-us { top: 20vh; }
+  .how-to-buy { top: 26vh; }
+  .infra-res { top: 32vh; }
+  .infra-com { top: 38vh; }
+  .cfo { top: 44vh; }
+
+  .video {
+    font-size: 1rem;
+    bottom: 10vh;
+    left: 5vw;
+    padding: 12px;
+  }
+
+  .video img {
+    width: 3vh;
+    height: 3vh;
+  }
+
+  .callback {
+    font-size: 1rem;
+    padding: 0.8rem 1.6rem;
+    bottom: 10vh;
+    right: 5vw;
+  }
+
+  .container {
+    width: 60vw;
+    padding: 6vw;
+  }
+
+  .submit-btn {
+    width: 8vw;
+    height: 8vw;
+	 margin:2rem auto 0;
+  }
+
+  .submit-btn svg {
+    width: 3vw;
+    height: 4vh;
+  }
+}
+

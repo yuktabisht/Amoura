@@ -1,0 +1,1585 @@
+@charset "utf-8";
+/* CSS Document */
+
+*{
+	padding:0;
+   margin:0;
+	scroll-behavior: smooth;
+	
+}
+
+body{
+	width:100%;
+	height:200vh;
+	background: radial-gradient(circle, #001024, #000c1d);
+}
+
+.menu{
+	width:10vw;
+	height:6vh;
+	position:absolute;
+	top:3vh;
+	left:5vw;
+	background-color:#191c10;
+	border-radius:5vw;
+	text-decoration: none;
+  transition: color 0.3s ease, background-color 0.3s ease;
+	cursor:pointer;
+	z-index:10;
+	}
+
+.menu:hover {
+  color:black;
+  background-color: white;
+  border-radius: 5vw;
+}
+
+.menu_burger img{
+	position:absolute;
+	top:2vh;
+	left:1vw;
+	height:2.5vh;
+}
+
+.menu_content{
+	color:#f4cb4b;
+	font-size:1.8vw;
+	font-style:Montserrat;
+	position:absolute;
+	top:1vh;
+	left:3.5vw;
+}
+
+.logo img{
+	position:absolute;
+	top:1vh;
+	left:23vw;
+	height:9vh;
+	z-index:10;
+}
+
+.logo:hover img{
+	transform: scale(1.05)
+}
+
+.video img {
+  position: absolute;
+  top: 3vh;
+  left: 58vw;
+  width: auto;
+  height: 6vh;
+	overflow:hidden;
+  object-fit: cover;
+	
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.img-default{
+	opacity: 1;
+  
+  z-index: 2;
+}
+
+.img-hover {
+  opacity: 0;
+  transform: scale(1);
+  z-index: 2;
+}
+
+.video:hover .img-default {
+  opacity: 0;
+}
+
+.video:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.1); /* grow effect */
+}
+
+.favourite img {
+  position: absolute;
+  top: 3vh;
+  left: 63vw;
+  width: auto;
+  height: 6vh;
+	overflow:hidden;
+  object-fit: cover;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.favourite:hover .img-default {
+  opacity: 0;
+}
+
+.favourite:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.1); /* grow effect */
+}
+
+.call img {
+  position: absolute;
+  top: 3vh;
+  left: 93vw;
+	z-index:99999999;
+  width: auto;
+  height: 6vh;
+	overflow:hidden;
+  object-fit: cover;
+  transition: opacity 0.3s ease, transform 0.4s ease;
+}
+
+.call:hover .img-default {
+  opacity: 0;
+}
+
+.call:hover .img-hover {
+  opacity: 1;
+  transform: scale(1.1); /* grow effect */
+}
+
+.search{
+	position:absolute;
+	top:3vh;
+	left:69vw;
+	background-color:#191c10;
+	height:6vh;
+	width:23vw;
+	border-radius:10vw;
+	z-index:10;
+}
+
+.search:hover {
+  color:black;
+  background-color: black;
+  border-radius: 5vw;
+}
+
+.search_icon img{
+	height:4vh;
+	position:absolute;
+	top:1.5vh;
+	left:1vw;
+}
+
+.search_text{
+	font-size:1.5vw;
+	position:absolute;
+	top:1.5vh;
+	left:4.5vw;
+	color:white;
+	font-weight:bold;
+	
+}
+
+.amoura img{
+	position:absolute;
+	top:45vh;
+	left:0;
+	width:88%;
+	
+}
+
+.amoura_2 img{
+	position:absolute;
+	top:45vh;
+	left:0;
+	width:88%;
+	z-index:10;
+}
+
+.image1{
+	position:absolute;
+	top:15vh;
+	left:23vw;
+	height:85vh;
+	overflow: hidden;
+}
+
+.parallax-hover {
+  width: 120%;
+  height: auto;
+  transition: transform 0.5s ease;
+  transform: scale(1.05);
+}
+
+.image1:hover .parallax-hover {
+  transform: scale(1.05) translate(-2vw, -2vw);
+}
+
+.introduction{
+	width:28vw;
+	font-size:1.1vw;
+	color:white;
+	position:absolute;
+	top:17vh;
+	left:3vw;
+	z-index:12;
+	font-family:Montserrat;
+}
+
+.hero_box{
+	background-color:#002b4f;
+	width:18.2vw;
+	height:35vh;
+	position:absolute;
+	top:65vh;
+	right:0;
+	z-index:12;
+}
+
+.scroll-down img{
+	position:absolute;
+	bottom:3vh;
+	left:8vw;
+	transform: translateX(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.scroll-down img{
+	width:3vw;
+	animation: bounce 1.8s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(1vw);
+  }
+}
+
+
+
+.co-founder_bg img{
+	position:absolute;
+	left:61vw;
+	top:105vh;
+	height:130vh;
+}
+
+  .co-founder_text{
+	width:30vw;
+	color:white;
+	font-family:Montserrat;
+	font-style:italic;
+	position:absolute;
+	top:106vh;
+	left:35vw;
+}
+
+.co-founder_image img{
+	width:25vw;
+	position:absolute;
+	top:160vh;
+	left:40vw;
+	z-index:2;
+}
+
+
+
+.co-founder_image:hover .parallax-hover {
+  transform: scale(1.05) translate(-1vw,-1vw);
+}
+
+.co-founder_{
+	font-size:1.2vw;
+	font-family:Montserrat;
+	color:#ACADA8;
+	font-weight:bold;
+	position:absolute;
+	top:215vh;
+	left:39.5vw;
+	z-index:2;
+}
+
+.co-founder_name {
+  font-size:30vw;
+  font-weight: bold;
+  color: transparent; 
+  -webkit-text-stroke: 0.1vw #f3aa1d;
+  text-transform: uppercase;
+  font-family:arial;
+  position: absolute;
+	top:120vh;
+	left:10vw;
+  z-index:1;
+}
+
+.featured_properties{
+	font-size:4vw;
+	font-family:poppins;
+	color:#f4cb4b;
+	position:absolute;
+	top:240vh;
+	left:28vw;
+	font-weight:bold;
+}
+
+
+#slide{overflow:hidden;}
+
+
+.box{
+	width:100%;
+	height:30vh;
+	background:rgba(0,0,0,0.5);
+	z-index:10;
+	border-radius:50px;}
+
+
+.box:nth-child(1),
+.box:nth-child(2){
+    left:0;
+    top:0;
+    transform: translate(0,0);
+    border-radius: 50px;
+    width:100%;
+    height:100%;
+    margin-left:0vw;
+    margin-top:0vh;}
+
+
+.box:nth-child(3){
+    left:20%;}
+
+
+.box:nth-child(4){
+    left:calc(10% + 100px);}
+
+
+.box:nth-child(5){
+    left:calc(10% + 150px);}
+
+.box:nth-child(n+6){
+    left:calc(10% + 200px);
+    opacity: 0;}
+
+.box .content{
+    position: absolute;
+    top:50%;
+    left:20px;
+    width:300px;
+    text-align: left;
+    padding:0;
+    color:#eee;
+    transform: translate(0,0%);
+    display: none;
+    font-family: system-ui;}
+
+
+.box:nth-child(2) .content{
+    display: block;
+    z-index: 11111;}
+
+
+/*small circles*/
+.item{
+    width:5vw;
+    height:10vh;
+    background-position: 50% 50%;
+    transition: 0.5s;
+    background-size: cover;
+    position: absolute;
+    top:330vh;
+    transform: translate(0,0%);
+    border-radius: 50%;
+    z-index:11111;}
+   
+
+/*big display*/
+.item:nth-child(1),
+.item:nth-child(2){
+    left:0;
+    top:250vh;
+    transform: translate(0,0);
+    border-radius: 50px;
+    width:90%;
+    height:90%;
+    margin-left:5vw;
+    margin-top:5vh;}
+     
+
+
+.item:nth-child(3){
+    left:45%;}
+
+
+.item:nth-child(4){
+    left:calc(48% + 100px);}
+
+
+.item:nth-child(5){
+    left:calc(20% + 150px);}
+
+
+.item:nth-child(n+6){
+    left:calc(10% + 200px);
+    opacity: 0;}
+	
+
+
+
+.item .content{
+    position: absolute;
+    top:50%;
+    left:5vw;
+    width:50vw;
+    text-align: left;
+    padding:0;
+    color:#eee;
+    transform: translate(0,-50%);
+    display: none;
+    font-family: Montserrat;}
+
+
+.item:nth-child(2) .content{
+    display: block;
+    z-index: 11111;}
+
+
+.item .name{
+    font-size: 40px;
+    font-weight: bold;
+    opacity: 0;
+    animation:showcontent 1s ease-in-out 1 forwards}
+
+
+.item .des{
+	
+	font-size:25px;
+    margin:20px 0;
+	font-weight:bold;
+    opacity: 0;
+    animation:showcontent 1s ease-in-out 0.3s 1 forwards}
+
+
+
+
+
+@keyframes showcontent{
+    from{opacity: 0;
+         transform: translate(0,10px);
+         filter:blur(33px);}
+	
+	
+	to{opacity: 1;
+       transform: translate(0,0);
+       filter:blur(0);}}
+
+
+.buttons{
+    position: absolute;
+    top:270vh;
+    z-index: 2;
+    text-align: center;
+    width:100%;
+    opacity:100%;	
+    margin-top:80vh;
+}
+   
+
+.buttons button{
+    width:5vw;
+    height:10vh;
+    border-radius: 50%;
+   
+    transition: 0.5s;}
+   
+
+.buttons button:hover{
+    background-color:#191c10;}
+
+
+.content .des{font-size:2vh;}
+
+@media (max-width: 768px) {
+  .item .name {
+    font-size: 24px;
+  }
+  .item .des {
+    font-size: 16px;
+  }
+  .buttons {
+    top: 10vh;
+    margin-top: 60vh;
+  }
+}
+/*3rd tab view of product effect ends*/		
+
+
+
+/*panaromic view*/
+
+.scroll-container {
+  position: absolute;
+	top:370vh;
+  left:35vw;
+}
+
+.scroll-text {
+  font-size: 4rem;
+  font-weight: bold;
+  transition: transform 0.1s ease-out;
+  will-change: transform;
+	color:#f4cb4b;
+	
+}
+
+.panorama-container {
+  width: 99vw;
+  height:80vh;
+  overflow: hidden;
+  position: absolute;
+  top:410vh;
+  
+}
+
+.panorama-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: auto;
+  transition: transform 0.1s ease-out;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.panorama-indicator {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 3px;
+  transition: left 0.1s ease-out;
+  pointer-events: none;
+}
+
+/*amenities*/
+
+.amenities_title{
+    font-size:10vw;
+  font-weight: bold;
+  color: transparent; 
+  -webkit-text-stroke: 0.1vw #f3aa1d;
+  text-transform: uppercase;
+  font-family:arial;
+  position: absolute;
+	top:490vh;
+	left:25%;
+  z-index:1;	
+}
+
+.amenities-residential img{
+	width:30%;
+	position:absolute;
+	top:523vh;
+	left:15%;
+	opacity:1;
+}
+
+.amenities-residential:hover img{
+	transform: scale(1.4);
+	transition:0.5s ease;
+	opacity:0.5;
+}
+
+.amenities-residential-text{
+	height:60vh;
+	width:25vw;
+	background-color:#282828;
+	font-size:1.1rem;
+	color:white;
+	font-family:Montserrat;
+	opacity: 0;
+  transition: opacity 0.5s ease;
+  position: absolute;
+  top: 535vh; /* adjust as needed */
+  left: 35%;  /* adjust as needed */
+	padding:20px;
+	line-height:2;
+	z-index:10;
+}
+
+.amenities-residential:hover ~ .amenities-residential-text {
+  opacity: 1;
+}
+
+
+
+.amenities-commercial img{
+	width:30%;
+	position:absolute;
+	top:523vh;
+	right:15%;
+	opacity:1;
+}
+
+.amenities-commercial:hover img{
+	transform: scale(1.4);
+	transition:0.5s ease;
+	opacity:0.5;
+}
+
+.amenities-commercial-text{
+	height:60vh;
+	padding:20px;
+	width:25vw;
+	background-color:#282828;
+	font-size:1.1rem;
+	color:white;
+	font-family:Montserrat;
+	opacity: 0;
+  transition: opacity 0.5s ease;
+  position: absolute;
+  top: 535vh; /* adjust as needed */
+  left: 35%;  /* adjust as needed */
+	line-height:2;
+	z-index:10;
+}
+
+.amenities-commercial:hover ~ .amenities-commercial-text {
+  opacity: 1;
+}
+
+/* car section*/
+.car-text{
+	width:100%;
+	background-color:#c7b8af;
+	height:80vh;
+	position:absolute;
+	top:600vh;
+}
+
+.car-text p3{
+	position:absolute;
+	top:3.5vh;
+	left:27vw;
+	color:black;
+	font-size:3.5rem;
+	font-weight:bolder;
+}
+
+.car-text p1{
+	position:absolute;
+	top:14vh;
+	left:32vw;
+	color:black;
+	font-size:1.5rem;
+	font-weight:bold;
+}
+
+.car-text p2{
+	position:absolute;
+	top:21vh;
+	left:7.5%;
+	width:85%;
+	color:black;
+	font-size:1.5rem;
+	font-weight:bold;
+}
+
+.car-image{
+  position: absolute;
+  top: 625vh; /* Adjust as needed */
+  left: -20vw; /* Start off-screen */
+  width: 35vw; /* Adjust size */
+  transition: transform 6s ease-out;
+	z-index:2;
+}
+
+.car-image.animate {
+  transform: translateX(80vw); /* Moves the car across screen */
+}
+/* car section ends*/
+
+/*infrastructure section starts*/
+
+.infrastructure-heading{
+	position:absolute;
+	top:690vh;
+	left:10vw;
+	font-size:7vw;
+  font-weight: bold;
+  color: transparent; 
+  -webkit-text-stroke: 0.1vw #f3aa1d;
+  text-transform: uppercase;
+  font-family:arial;
+ 
+}
+
+/*infra1*/
+/* Main image container */
+.image-container1 {
+  position: absolute;
+	top:705vh;
+	left:52vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container1:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container1:hover .small-image{
+	opacity:0;
+}
+
+/*infra1 ends*/
+
+/*infra2*/
+/* Main image container */
+.image-container2 {
+  position: absolute;
+	top:745vh;
+	left:23vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container2:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container2:hover .small-image{
+	opacity:0;
+}
+
+/*infra2 ends*/
+
+/*infra3*/
+/* Main image container */
+.image-container3 {
+  position: absolute;
+	top:765vh;
+	left:52vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container3:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container3:hover .small-image{
+	opacity:0;
+}
+
+/*infra3 ends*/
+
+/*infra4*/
+/* Main image container */
+.image-container4 {
+  position: absolute;
+	top:805vh;
+	left:23vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container4:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container4:hover .small-image{
+	opacity:0;
+}
+
+/*infra4 ends*/
+
+/*infra5*/
+/* Main image container */
+.image-container5 {
+  position: absolute;
+	top:825vh;
+	left:52vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container5:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container5:hover .small-image{
+	opacity:0;
+}
+
+/*infra5 ends*/
+
+/*infra6*/
+/* Main image container */
+.image-container6 {
+  position: absolute;
+	top:865vh;
+	left:23vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container6:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container6:hover .small-image{
+	opacity:0;
+}
+
+/*infra6 ends*/
+
+
+/*infra7*/
+/* Main image container */
+.image-container7 {
+  position: absolute;
+	top:885vh;
+	left:52vw;
+  width: 25%;
+  height:50%;
+}
+
+.box1{
+	width:92%;
+	height:98%;
+	background-color:rgba(0,0,0,0);
+	color:white;
+	position:absolute;
+	top:0vh;
+	z-index:2;
+	opacity:0;
+	font-family:montserrat;
+	font-size:1rem;
+	padding-left:10px;
+	padding-right:20px;
+	padding-top:10px;
+}
+.main-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container7:hover{
+	transform: scale(1.2);
+	transition:0.5s ease;
+}
+
+.box1:hover{
+	background-color:rgba(0,0,0,0.7);
+	opacity:1;
+	transition:0.5s ease;
+}
+
+/* Overlay for positioning paragraph, title, and second image */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0vw;
+  width: 90%;
+  height: 90%;
+  padding: 20px;
+  z-index: 1;
+	
+}
+
+/* Paragraph at the top of the image */
+
+
+.image-title{
+  position: absolute;
+  bottom: 0vh;
+  left:0vw;
+  padding:15px;
+	opacity:1;
+  color: white;
+  font-size: 1rem;
+  font-family:montserrat;
+  z-index: 3;
+  font-weight:bold;
+}
+
+
+
+/* Small image in the center */
+.small-image-container {
+  position: absolute;
+  top: 50%; /* Center vertically */
+  left:50%; /* Center horizontally */
+  transform: translate(-50%, -50%);
+  z-index:10;
+}
+
+.small-image {
+  width:3vw; /* Adjust size of the small image */
+  height: auto;
+  
+}
+
+.image-container7:hover .small-image{
+	opacity:0;
+}
+
+/*infra7 ends*/
+  /* infrastructure section ends here */
+
+/*testimonial section starts here*/
+
+.slider-container {
+  width: 100%;
+  overflow-x: hidden;
+  position: absolute;
+  top:938vh;
+  left:0;
+  padding: 50px 0;
+}
+
+/* Slider wrapper scrolls continuously */
+.slider {
+  display: flex;
+  gap: 30px;
+  animation: scrollSlider 30s linear infinite;
+  width: max-content;
+}
+
+/* Pause animation on hover */
+.slider-container:hover .slider {
+  animation-play-state: paused;
+}
+
+/* Smooth infinite scroll keyframes */
+@keyframes scrollSlider {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.review-card {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(40px);
+  color: white;
+  border-radius: 20px;
+  max-width: 20vw;
+  height: 40vh;
+  text-align: center;
+  transition: transform 0.5s ease;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative;
+  padding-top: 15vh;
+  flex: 0 0 auto;
+}
+
+.review-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
+  z-index: 2;
+}
+
+.initial-circle {
+  width: 6vw;
+  height: 12vh;
+  border-radius: 50%;
+  border: 1px solid white;
+  font-size: 4rem;
+  font-family: Poppins, sans-serif;
+  font-weight: bold;
+  background-color: #001024;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-text-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-family: Poppins, sans-serif;
+  padding: 0 10px;
+  margin-top: 10px;
+}
+
+.review-text {
+  font-size: 1rem;
+  font-family: Poppins, sans-serif;
+  padding: 10px;
+  line-height: 1.3;
+}
+
+/*testimonial section ends here*/
+
+.map img{
+	width:36%;
+	position:absolute;
+	top:1010vh;
+	left:32%;
+}
+
+/*footer starts*/
+.footer{
+	width:100%;
+	height:50vh;
+	position:absolute;
+	top:1090vh;
+	
+}
+
+.footer-no{
+	position:absolute;
+	top:10vh;
+	left:5vw;
+	color:white;
+	font-size:1.3rem;
+	font-weight:bold;
+	font-family:Montserrat;
+	cursor:pointer;
+}
+
+.footer-no:hover{
+	color:#f4cb4b;
+}
+
+.footer-address h1{
+	position:absolute;
+	top:25vh;
+	left:5vw;
+	font-weight:bold;
+	color:white;
+	font-size:1.3rem;
+	
+	font-family:Montserrat;
+}
+
+.footer-address p1{
+	position:absolute;
+	top:30vh;
+	
+	width:20vw;
+	left:5vw;
+	color:white;
+	font-size:1.3rem;
+	font-family:Montserrat;
+}
+
+.footer-address p2{
+	position:absolute;
+	top:43vh;
+	
+	width:20vw;
+	left:5vw;
+	color:white;
+	font-size:1.3rem;
+	font-family:Montserrat;
+}
+
+.footer-des{
+	position:absolute;
+	top:10vh;
+	
+	width:40vw;
+	right:5vw;
+	color:white;
+	font-size:1rem;
+	font-family:Montserrat;
+}
+
+.instagram{
+	position:absolute;
+	top:28vh;
+    right:5vw;
+	font-size:1rem;
+	display:flex;
+	font-family:montserrat;
+	color:white;
+}
+
+.instagram img{
+	width:2vw;
+	height:auto;
+}
+
+.facebook{
+	position:absolute;
+	top:35vh;
+    right:5vw;
+	font-size:1rem;
+	display:flex;
+	font-family:montserrat;
+	color:white;
+}
+
+.facebook img{
+	width:2vw;
+	height:auto;
+}
+
+.twitter{
+	position:absolute;
+	top:42vh;
+    right:5vw;
+	font-size:1rem;
+	display:flex;
+	font-family:montserrat;
+	color:white;
+}
+
+.twitter img{
+	width:2vw;
+	height:auto;
+}
